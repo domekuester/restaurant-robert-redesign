@@ -68,6 +68,7 @@ MAP = {
     # (Blick über den Brillenrand am Spülbecken) bleibt im Archiv.
     "team-rene-lindemann": "Rene-new.jpg",
     "team-yukihiro-takahashi": "yuki.jpg",
+    "team-ruzhdi": "Rushdi.jpg",
     "kueche-flambe-sw": "P1360623.jpg",
     "kueche-fleisch-sw": "P1360609.jpg",
 }
